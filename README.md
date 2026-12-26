@@ -54,9 +54,9 @@ Run `python3 tests/check.py` from the project directory with Python 3.10+ and No
 
 For a bug report, include the browser version, a minimal fictional example, the expected result and the actual result. For a calculation change, include a regression test and explain the business assumption.
 
-## License status
+## License
 
-The original project code and documentation are available for inspection. No open-source license has been selected for them. The third-party code below retains its own terms.
+The original code and documentation in Freight Compare v0.2 are licensed under the [MIT License](LICENSE). The standalone HTML file includes the license notice.
 
 ### Third-party code
 
